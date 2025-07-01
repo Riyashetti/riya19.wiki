@@ -1,0 +1,1 @@
+"C:\Users\ADMIN\Pictures\Screenshots\Screenshot 2025-07-01 114425.png"
