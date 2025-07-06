@@ -1,70 +1,71 @@
 **_GITHUB COMMANDS_**
 
 
-_1. Initializes a new Git repository in your local folder. Run this inside the folder that_
+**_1**. Initializes a new Git repository in your local folder. Run this inside the folder that_
 _contains your webpage._
 
 **_git init_**
 
-_2. Sets your Git identity. Required once per machine._
+**_2.** Sets your Git identity. Required once per machine._
 _git config --global user.name "Your Name"_
 _git config --global user.email "you@example.com"_
 
-_3. Adds all modified/created files to the staging area (prepares them to be committed)._
+**_3.** Adds all modified/created files to the staging area (prepares them to be committed)._
 _git add ._
 
-_4. Commits the changes with a message (a snapshot of your current work)_
+**_4**. Commits the changes with a message (a snapshot of your current work)_
 _git commit -m "Your commit message"_
 
-_5. Links your local repo to GitHub remote repo. Replace with your actual repo URL._
+**_5.** Links your local repo to GitHub remote repo. Replace with your actual repo URL._
 _git remote add origin https://github.com/yourusername/your-repo.git_
 
-_6. Verifies the connected remote repository._
+**_6.** Verifies the connected remote repository._
 _git remote -v_
 
-_7. Pushes your local code to GitHub’s main branch for the first time (the -u links your_
+**_7. **Pushes your local code to GitHub’s main branch for the first time (the -u links your_
 _local and remote branch)._
 _git push -u origin main_
 
-_8. Pushes changes after the initial -u is set._
+**_8.** Pushes changes after the initial -u is set._
 _git push_
 
-_9. Pulls the latest code from GitHub into your local project. Resolves if others have_
+**_9.** Pulls the latest code from GitHub into your local project. Resolves if others have_
 _updated the repo._
 _git pull_
 
-_10. Downloads a GitHub repo to your local system._
+**_10.** Downloads a GitHub repo to your local system._
 _git clone https://github.com/username/repo.git_
 
-_11. Shows the status of your files (tracked, modified, untracked)._
+**_11.** Shows the status of your files (tracked, modified, untracked)._
 _git status_
 
-_12. Shows commit history._
+**_12.** Shows commit history._
 _git log_
 
-_13. Shows the changes between commits or your working directory and the last commit._
+**_13.** Shows the changes between commits or your working directory and the last commit._
 _git diff_
 
-_14. Lists all branches and highlights the current one._
+**_14.** Lists all branches and highlights the current one._
 _git branch_
 
-_15. Creates a new branch._
+**_15.** Creates a new branch._
 _git branch branch_name_
 
-_16. Switches to another branch._
+**_16.** Switches to another branch._
 _git checkout branch_name_
 
-_17. Merges another branch into your current branch._
+**_17.** Merges another branch into your current branch._
 _git merge branch_name_
 
-_18. Discards changes in the working directory (uncommitted)._
+**_18.** Discards changes in the working directory (uncommitted)._
 _git restore filename_
 
-_19. Unstages a file (removes it from staging area)_
+**_19.** Unstages a file (removes it from staging area)_
 _git reset HEAD filename_
 
-_20. Resets the entire project to the last commit (DANGEROUS!)._
-_Example Flow to Upload Your Webpage to GitHub_
+**_20.** Resets the entire project to the last commit (DANGEROUS!)._
+
+**__Example Flow to Upload Your Webpage to GitHub__**
 _cd your-project-folder_
 
 _git init_
@@ -87,11 +88,14 @@ _COPY . ._
 _EXPOSE 5000_
 _CMD ["python", "app.py"]_
 _git reset --hard_
-_21. Temporarily saves your work and resets working directory._
+
+**_21.** Temporarily saves your work and resets working directory._
 _git stash_
-_22. Restores the saved stash._
+
+_**22.** Restores the saved stash._
 _git stash pop_
-_23. Tags a version release (useful in production)._
+
+**_23.** Tags a version release (useful in production)._
 _git tag v1.0_
 _app.py_
 _from flask import Flask, jsonify_
@@ -101,7 +105,8 @@ _app = Flask(name)_
 _@app.route("/")_
 _def home():_
 _return "_
-_🚀DevOps Dashboard API_
+
+**_🚀DevOps Dashboard API_**
 _Try /status to see CI/CD pipeline info._
 _@app.route("/status")_
 _def status():_
@@ -133,7 +138,8 @@ _Save Docker name and password in Secrets_
 _Secret Name Value_
 _DOCKER_USERNAME uname_
 _DOCKER_PASSWORD (your Docker password or token)_
-_steps:_
+
+**_steps:_**
 _- name: Checkout source code_
  _uses: actions/checkout@v3_
 _- name: Set up Docker Buildx_
